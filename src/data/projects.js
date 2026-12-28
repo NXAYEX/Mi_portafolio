@@ -12,7 +12,7 @@ export const projects = [
     number: "01",
     name: "BuBox",
     year: "2026",
-    status: "Proyecto en curso · Feria de Software USM",
+    status: "Proyecto universitario · Feria de Software USM",
     role: "Tech Lead backend y diseño del detector de parónimos",
     tools: ["Python", "FastAPI", "React Native", "Expo", "Scrum", "NLP"],
     plateClass: "bg-mint",
@@ -115,6 +115,42 @@ export const projects = [
       },
     ],
   },
+  {
+    slug: "planner",
+    number: "04",
+    name: "Planificador personal",
+    year: "2025",
+    title:
+      "Primero fue un gestor de tareas simple, luego le fuí añadiendo multiples funcionalidades como un habits tracker, contador inverso, diario, pizarra y 'vida en semanas'",
+    status: "Proyecto personal",
+    role: "Planificador multifuncional",
+    tools: ["Vercel", "React", "Javascript", "Supabase", "Diseño"],
+    plateClass: "bg-pink",
+    hoverClass: "hover:bg-peach/40",
+    image: null,
+    imageAlt: "",
+    motif: String.raw`
+     |\___/|
+   =( o w o )=`.slice(1),
+    problem:
+      "Funcionalidades como el habit tracker, contador inverso, pizarras y vida en semanas. ",
+    contribution: [
+      "Apartir de un gestor de tareas básico, pense en diferentes funcionalidades utiles.",
+      "Organice como se debería ver las funcionalidades, para poder darle un buen promt a claude.",
+      "Conecte Supabase (base de datos) con vercel para el despliegue del proyecto y cualquier persona tenga acceso.",
+    ],
+    process:
+      "Multiples funcionalidades de organización y gestor de tareas y creatividad en un mismo lugar, facilitando así la organización a estudiantes.",
+    result:
+      "Proyecto libre en Github y cualquier persona lo puede usar creandose una cuenta.",
+    improvement: "Me falta lo de recuperar contraseña, al principio este proyecto nacio para uso personal, pero para mejorarlo debo añadir esas opciones de recuperación.",
+    evidence: [
+      {
+        label: "Ir al sitio",
+        url: "https://gestion-tareas-bootcamp-nirde0k1h-nxayex.vercel.app/habitos",
+      },
+    ],
+  }
 ];
 
 export const getProject = (slug) => projects.find((project) => project.slug === slug);

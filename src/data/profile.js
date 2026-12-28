@@ -3,11 +3,11 @@ export const profile = {
   name: "Nayely Pérez Berna",
   firstLine: "NAYELY",
   secondLine: "PÉREZ BERNA",
-  role: "Ingeniera en formación · IA y ciencia de datos",
+  role: "Ingeniería civil informática · IA y ciencia de datos",
   pitch:
     "Convierto problemas reales en soluciones comprensibles y bien fundamentadas.",
-  seeking: "Busco práctica profesional en IA y ciencia de datos, remota o híbrida.",
-  email: "Nayelyb403@gmail.com",
+  seeking: "Busco práctica profesional en IA y ciencia de datos, remota, híbrida o presencial.",
+  email: "Nayely.perez@sansano.usm.cl",
   linkedin: "https://www.linkedin.com/in/nayely-pérez-berna-8b4466295",
   github: "https://github.com/NXAYEX",
   // El CV público va en public/cv/CV-Nayely-Perez.pdf. Para actualizarlo, reemplaza ese archivo.
@@ -27,6 +27,7 @@ export const heroFacts = [
   { label: "BuBox", detail: "Tech Lead · apoyo a la lectura con dislexia" },
   { label: "OJO ON", detail: "OCR de etiquetas de precio para personas ciegas" },
   { label: "XAI", detail: "Retina con Vision Transformers y LIME · F1 > 93%" },
+  { label: "planificador personal", detail: "Proyecto personal de gestion de tareas, habits tracker y otras funcionalidades."}
 ];
 
 //export const portraits = [

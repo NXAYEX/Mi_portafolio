@@ -31,6 +31,7 @@ export const tools = [
   { name: "Python", level: "Avanzado" },
   { name: "MongoDB", level: "Avanzado" },
   { name: "Java", level: "Medio" },
+  { name: "C++",  level: "Medio"},
   { name: "Neo4j", level: "Medio" },
   { name: "LaTeX", level: "Medio" },
   { name: "Excel", level: "Básico-medio" },
@@ -39,7 +40,7 @@ export const tools = [
 export const strengths = ["Autodidacta", "Creativa", "Lidera equipos"];
 
 export const aboutText =
-  "Estudio Ingeniería Civil en Informática en la Universidad Técnica Federico Santa María, con foco en IA y ciencia de datos. Me motiva entender a fondo las cosas antes de usarlas, y trabajo bien en equipo, a menudo liderando. También dibujo, y esa mirada de ilustradora se nota en cómo construyo interfaces.";
+  "Estudio Ingeniería Civil en Informática en la Universidad Técnica Federico Santa María, con foco en IA y ciencia de datos. Me motiva entender a fondo las cosas antes de usarlas, y trabajo bien en equipo, a menudo liderando.";
 
 export const timeline = [
   {

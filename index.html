@@ -10,13 +10,13 @@
     />
     <meta name="color-scheme" content="light dark" />
     <script>
-      // Aplica el tema guardado (o el del sistema) antes de pintar, para evitar un destello blanco
+      // Aplica el tema guardado (o claro por defecto) antes de pintar, para evitar un destello
       try {
         var saved = localStorage.getItem("theme");
-        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-        if (saved === "dark" || (!saved && prefersDark)) {
+        if (saved === "dark") {
           document.documentElement.classList.add("dark");
         }
+        // Si no hay guardado, usa claro (que es el default del navegador sin la clase "dark")
       } catch (e) {}
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />

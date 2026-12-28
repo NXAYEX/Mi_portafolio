@@ -1,8 +1,6 @@
 import { Mail } from "lucide-react";
-import AsciiPortrait from "./AsciiPortrait";
 import AsciiDonut from "./AsciiDonut";
 import HeroFacts from "./HeroFacts";
-import { nayelyArt } from "../data/asciiArt";
 import { profile } from "../data/profile";
 
 const focusRing =
@@ -46,13 +44,19 @@ function Hero() {
 
         {/* En celular tu retrato va antes que la dona; en pantalla ancha, la dona a la izquierda y tú a la derecha */}
         <div className="mx-auto w-full max-w-[360px] lg:order-3 lg:max-w-none">
-          <AsciiPortrait
-            art={nayelyArt}
-            label="Retrato de Nayely dibujado con caracteres ASCII"
-            caption="Nayely"
-            detail="USM · Informática"
-            square
-          />
+          <figure className="mx-auto w-full">
+            <div className="aspect-square border-2 border-ink overflow-hidden">
+              <img
+                src="/buxy_yo.png"
+                alt="Retrato de Nayely"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <figcaption className="mt-8 flex items-baseline justify-between border-t-2 border-ink pt-2">
+              <span className="font-display text-xl font-extrabold uppercase">Nayely</span>
+              <span className="text-sm">USM · Informática</span>
+            </figcaption>
+          </figure>
         </div>
 
         <div className="mx-auto w-full max-w-[280px] lg:order-1 lg:max-w-none">
